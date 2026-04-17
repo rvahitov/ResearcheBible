@@ -1,0 +1,13 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/ResearchBible.Library/ResearchBible.Library.csproj" />
+  </Folder>
+  <Folder Name="/tests/" />
+  <Folder Name="/tests/ResearchBibe.Library.Tests/">
+    <Project Path="tests/ResearchBibe.Library.Tests/ResearchBible.Library.Tests.csproj" />
+  </Folder>
+  <Folder Name="/_build/">
+    <File Path="Directory.Build.props" />
+    <File Path="Directory.Packages.props" />
+  </Folder>
+</Solution>
