@@ -1,0 +1,32 @@
+<Project>
+
+    <PropertyGroup>
+        <ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
+        <CentralPackageTransitivePinningEnabled>true</CentralPackageTransitivePinningEnabled>
+    </PropertyGroup>
+
+    <!--DDD Libraries-->
+    <ItemGroup>
+        <PackageVersion Include="MediatR" Version="14.1.0"/>
+        <PackageVersion Include="SequentialGuid" Version="5.0.7"/>
+    </ItemGroup>
+    <!-- Logging Libraries -->
+    <ItemGroup>
+        <PackageVersion Include="Serilog.AspNetCore" Version="10.0.0"/>
+    </ItemGroup>
+
+    <!-- Web Libraries -->
+    <ItemGroup>
+        <PackageVersion Include="Microsoft.AspNetCore.OpenApi" Version="10.0.6"/>
+        <PackageVersion Include="FastEndpoints" Version="8.1.0"/>
+    </ItemGroup>
+
+    <!-- Testing Libraries -->
+    <ItemGroup>
+        <PackageVersion Include="coverlet.collector" Version="8.0.1"/>
+        <PackageVersion Include="Microsoft.NET.Test.Sdk" Version="18.4.0"/>
+        <PackageVersion Include="xunit" Version="2.9.3"/>
+        <PackageVersion Include="xunit.runner.visualstudio" Version="3.1.5"/>
+        <PackageVersion Include="FakeItEasy" Version="9.0.1"/>
+    </ItemGroup>
+</Project>
