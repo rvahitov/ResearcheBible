@@ -1,0 +1,9 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+    <ItemGroup>
+        <PackageReference Include="Npgsql.EntityFrameworkCore.PostgreSQL"/>
+        <PackageReference Include="FluentMigrator.Runner.Postgres"/>
+    </ItemGroup>
+    <ItemGroup>
+        <ProjectReference Include="..\ResearchBible.Library.EntityFramework\ResearchBible.Library.EntityFramework.csproj"/>
+    </ItemGroup>
+</Project>

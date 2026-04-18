@@ -1,0 +1,6 @@
+@ResearchBible.Library.Service_HostAddress = http://localhost:5261
+
+GET {{ResearchBible.Library.Service_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

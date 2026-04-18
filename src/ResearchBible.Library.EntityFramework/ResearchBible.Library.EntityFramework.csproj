@@ -1,0 +1,9 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+    <ItemGroup>
+        <PackageReference Include="Microsoft.EntityFrameworkCore.Relational"/>
+        <PackageReference Include="FluentMigrator"/>
+    </ItemGroup>
+    <ItemGroup>
+        <ProjectReference Include="..\ResearchBible.Library\ResearchBible.Library.csproj"/>
+    </ItemGroup>
+</Project>

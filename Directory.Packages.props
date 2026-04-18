@@ -10,6 +10,7 @@
         <PackageVersion Include="MediatR" Version="14.1.0"/>
         <PackageVersion Include="SequentialGuid" Version="5.0.7"/>
     </ItemGroup>
+
     <!-- Logging Libraries -->
     <ItemGroup>
         <PackageVersion Include="Serilog.AspNetCore" Version="10.0.0"/>
@@ -19,6 +20,20 @@
     <ItemGroup>
         <PackageVersion Include="Microsoft.AspNetCore.OpenApi" Version="10.0.6"/>
         <PackageVersion Include="FastEndpoints" Version="8.1.0"/>
+    </ItemGroup>
+
+    <!--Data Access Libraries-->
+    <ItemGroup>
+        <PackageVersion Include="Microsoft.EntityFrameworkCore.Relational" Version="10.0.6"/>
+        <PackageVersion Include="Myth.Specification" Version="4.3.0"/>
+        <PackageVersion Include="Npgsql.EntityFrameworkCore.PostgreSQL" Version="10.0.1"/>
+        <PackageVersion Include="FluentMigrator" Version="8.0.1"/>
+        <PackageVersion Include="FluentMigrator.Runner.Postgres" Version="8.0.1"/>
+    </ItemGroup>
+
+    <!-- Utility Libraries -->
+    <ItemGroup>
+        <PackageVersion Include="Myth.Morph" Version="4.3.0"/>
     </ItemGroup>
 
     <!-- Testing Libraries -->
