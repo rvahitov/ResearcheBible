@@ -1,3 +1,5 @@
+using FastEndpoints;
+using FastEndpoints.Swagger;
 using Microsoft.AspNetCore.Builder;
 using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.Hosting;
@@ -11,6 +13,12 @@ EntityFrameworkModule.RegisterServices(builder.Services);
 PostgresModule.RegisterServices(builder.Services, builder.Configuration);
 DomainModule.RegisterServices(builder.Services);
 
+builder.Services.AddFastEndpoints().SwaggerDocument(o =>
+{
+    o.AutoTagPathSegmentIndex = 2;
+    o.UsePropertyNamingPolicy = false;
+});
+
 
 var app = builder.Build();
 
@@ -20,6 +28,7 @@ if (app.Environment.IsDevelopment())
 }
 
 app.UseHttpsRedirection();
+app.UseFastEndpoints().UseSwaggerGen();
 
 using (var scope = app.Services.CreateScope())
 {

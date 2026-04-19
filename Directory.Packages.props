@@ -20,6 +20,7 @@
     <ItemGroup>
         <PackageVersion Include="Microsoft.AspNetCore.OpenApi" Version="10.0.6"/>
         <PackageVersion Include="FastEndpoints" Version="8.1.0"/>
+        <PackageVersion Include="FastEndpoints.Swagger" Version="8.1.0"/>
     </ItemGroup>
 
     <!--Data Access Libraries-->
