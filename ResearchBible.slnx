@@ -4,6 +4,7 @@
     <Project Path="src/ResearchBible.Library.EntityFramework/ResearchBible.Library.EntityFramework.csproj" />
     <Project Path="src/ResearchBible.Library.Service/ResearchBible.Library.Service.csproj" />
     <Project Path="src/ResearchBible.Library/ResearchBible.Library.csproj" />
+    <Project Path="src/ResearchBible.ServiceDefaults/ResearchBible.ServiceDefaults.csproj" />
   </Folder>
   <Folder Name="/tests/" />
   <Folder Name="/tests/ResearchBibe.Library.Tests/">
