@@ -1,5 +1,6 @@
 <Solution>
   <Folder Name="/src/">
+    <Project Path="src/ResearchBible.Aspire/ResearchBible.Aspire.csproj" />
     <Project Path="src/ResearchBible.Library.EntityFramework.Postgres/ResearchBible.Library.EntityFramework.Postgres.csproj" />
     <Project Path="src/ResearchBible.Library.EntityFramework/ResearchBible.Library.EntityFramework.csproj" />
     <Project Path="src/ResearchBible.Library.Service/ResearchBible.Library.Service.csproj" />

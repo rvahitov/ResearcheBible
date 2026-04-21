@@ -8,9 +8,9 @@ using EntityFrameworkModule = ResearchBible.Library.EntityFramework.Module;
 using PostgresModule = ResearchBible.Library.EntityFramework.Postgres.Module;
 using DomainModule = ResearchBible.Library.Module;
 
-var builder = WebApplication.CreateBuilder(args);
+var builder = WebApplication.CreateBuilder(args).AddServiceDefaults();
 EntityFrameworkModule.RegisterServices(builder.Services);
-PostgresModule.RegisterServices(builder.Services, builder.Configuration);
+PostgresModule.RegisterServices(builder.Services);
 DomainModule.RegisterServices(builder.Services);
 
 builder.Services.AddFastEndpoints().SwaggerDocument(o =>

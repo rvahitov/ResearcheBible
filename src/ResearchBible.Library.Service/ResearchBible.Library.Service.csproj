@@ -6,6 +6,7 @@
     </ItemGroup>
     <ItemGroup>
       <ProjectReference Include="..\ResearchBible.Library.EntityFramework.Postgres\ResearchBible.Library.EntityFramework.Postgres.csproj" />
+      <ProjectReference Include="..\ResearchBible.ServiceDefaults\ResearchBible.ServiceDefaults.csproj" />
     </ItemGroup>
 
 </Project>

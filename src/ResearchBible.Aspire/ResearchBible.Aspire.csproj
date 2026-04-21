@@ -1,0 +1,16 @@
+<Project Sdk="Aspire.AppHost.Sdk/13.2.2">
+
+    <PropertyGroup>
+        <OutputType>Exe</OutputType>
+        <UserSecretsId>4a4da2f4-b22a-4dad-b052-79c1733de51f</UserSecretsId>
+    </PropertyGroup>
+    
+    <ItemGroup>
+        <PackageReference Include="Aspire.Hosting.PostgreSQL" />
+    </ItemGroup>
+    
+    <ItemGroup>
+      <ProjectReference Include="..\ResearchBible.Library.Service\ResearchBible.Library.Service.csproj" />
+    </ItemGroup>
+
+</Project>

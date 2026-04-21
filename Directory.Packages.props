@@ -47,6 +47,11 @@
     <ItemGroup>
         <PackageVersion Include="Myth.Morph" Version="4.3.0"/>
     </ItemGroup>
+    
+    <!-- Aspire Libraries -->
+    <ItemGroup>
+        <PackageVersion Include="Aspire.Hosting.PostgreSQL" Version="13.2.2"/>
+    </ItemGroup>
 
     <!-- Testing Libraries -->
     <ItemGroup>
