@@ -22,7 +22,7 @@ internal sealed class TextUnitRepository :
         _dataContext = dataContext;
     }
 
-    public async Task<IUnitOfWork> StartUnitOfWorkAsync(CancellationToken cancellationToken)
+    public async Task<IUnitOfWork> BeginUnitOfWorkAsync(CancellationToken cancellationToken)
     {
         var transaction = await _dataContext.Database.BeginTransactionAsync(cancellationToken);
         return new UnitOfWork(transaction);

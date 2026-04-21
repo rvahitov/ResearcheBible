@@ -21,7 +21,7 @@ public sealed class ChangeTextUnitTextHandler : IRequestHandler<ChangeTextUnitTe
 
     public async Task Handle(ChangeTextUnitText request, CancellationToken cancellationToken)
     {
-        await using var unitOfWork = await _repository.StartUnitOfWorkAsync(cancellationToken);
+        await using var unitOfWork = await _repository.BeginUnitOfWorkAsync(cancellationToken);
         var textUnit = await _repository.LoadAsync(request.TextUnitId, cancellationToken)
                        ?? throw new TextUnitNotFoundException(request.TextUnitId);
         textUnit.ChangeText(request.NewText);

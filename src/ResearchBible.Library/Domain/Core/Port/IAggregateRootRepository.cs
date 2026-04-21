@@ -7,7 +7,7 @@ public interface IAggregateRootRepository<TAggregateRoot, in TId>
     where TId : Identity
     where TAggregateRoot : AggregateRoot<TId>
 {
-    Task<IUnitOfWork> StartUnitOfWorkAsync(CancellationToken cancellationToken); 
+    Task<IUnitOfWork> BeginUnitOfWorkAsync(CancellationToken cancellationToken); 
     Task<TAggregateRoot?> LoadAsync(TId id, CancellationToken cancellationToken);
     Task SaveAsync(TAggregateRoot aggregateRoot, CancellationToken cancellationToken);
 }
