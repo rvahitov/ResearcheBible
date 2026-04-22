@@ -1,11 +1,13 @@
 <Solution>
   <Folder Name="/src/">
     <Project Path="src/ResearchBible.Aspire/ResearchBible.Aspire.csproj" />
+    <Project Path="src/ResearchBible.ServiceDefaults/ResearchBible.ServiceDefaults.csproj" />
+  </Folder>
+  <Folder Name="/src/Library/">
     <Project Path="src/ResearchBible.Library.EntityFramework.Postgres/ResearchBible.Library.EntityFramework.Postgres.csproj" />
     <Project Path="src/ResearchBible.Library.EntityFramework/ResearchBible.Library.EntityFramework.csproj" />
     <Project Path="src/ResearchBible.Library.Service/ResearchBible.Library.Service.csproj" />
     <Project Path="src/ResearchBible.Library/ResearchBible.Library.csproj" />
-    <Project Path="src/ResearchBible.ServiceDefaults/ResearchBible.ServiceDefaults.csproj" />
   </Folder>
   <Folder Name="/tests/" />
   <Folder Name="/tests/ResearchBibe.Library.Tests/">
