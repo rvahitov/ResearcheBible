@@ -10,6 +10,7 @@
   <Folder Name="/tests/" />
   <Folder Name="/tests/ResearchBibe.Library.Tests/">
     <Project Path="tests/ResearchBibe.Library.Tests/ResearchBible.Library.Tests.csproj" />
+    <Project Path="tests/ResearchBible.Library.EntityFramework.Tests/ResearchBible.Library.EntityFramework.Tests.csproj" />
   </Folder>
   <Folder Name="/_build/">
     <File Path="Directory.Build.props" />

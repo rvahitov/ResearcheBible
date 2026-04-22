@@ -3,7 +3,6 @@ using System.Diagnostics.CodeAnalysis;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore.Metadata.Builders;
 using ResearchBible.Library.Domain;
-using ResearchBible.Library.Exceptions;
 
 namespace ResearchBible.Library.EntityFramework.Entities;
 
