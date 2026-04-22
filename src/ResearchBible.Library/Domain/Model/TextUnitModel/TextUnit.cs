@@ -4,7 +4,7 @@ namespace ResearchBible.Library.Domain;
 
 public sealed class TextUnit : AggregateRoot<TextUnitId>
 {
-    public TextUnit() : base(TextUnitId.Empty)
+    internal TextUnit() : base(TextUnitId.Empty)
     {
     }
 
