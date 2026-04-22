@@ -52,10 +52,11 @@ public sealed class ChangeTextUnitTextEndpoint : Ep.Req<ChangeTextUnitTextReques
     }
 }
 
-file sealed class Summary : EndpointSummary
+file sealed class Summary : EndpointSummary<ChangeTextUnitTextRequest>
 {
     public Summary()
     {
         Summary = "Changes the text of a text unit.";
+        ExampleRequest = Examples.ChangeTextUnitTextRequest;
     }
 }

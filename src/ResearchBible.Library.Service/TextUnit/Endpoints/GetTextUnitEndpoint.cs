@@ -58,10 +58,11 @@ public sealed class GetTextUnitEndpoint : Ep.Req<GetTextUnitByIdRequest>.Res<Tex
     }
 }
 
-file sealed class Summary : EndpointSummary
+file sealed class Summary : EndpointSummary<GetTextUnitByIdRequest>
 {
     public Summary()
     {
         Summary = "Gets a text unit by its ID.";
+        ExampleRequest = new GetTextUnitByIdRequest { Id = Examples.TextUnitId };
     }
 }

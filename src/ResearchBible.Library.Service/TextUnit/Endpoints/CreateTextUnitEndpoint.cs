@@ -49,10 +49,11 @@ public sealed class CreateTextUnitEndpoint : Ep.Req<CreateTextUnitRequest>.NoRes
     }
 }
 
-file sealed class Summary : EndpointSummary
+file sealed class Summary : EndpointSummary<CreateTextUnitRequest>
 {
     public Summary()
     {
         Summary = "Creates a new text unit.";
+        ExampleRequest = Examples.CreateTextUnitRequest;
     }
 }
