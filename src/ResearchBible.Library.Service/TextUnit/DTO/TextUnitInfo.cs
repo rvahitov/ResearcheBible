@@ -2,7 +2,7 @@ using System;
 
 namespace ResearchBible.Library.Service.TextUnit.DTO;
 
-public sealed class TextUnitDto
+public sealed class TextUnitInfo
 {
     public required Guid Id { get; init; }
     public required Guid BookId { get; init; }

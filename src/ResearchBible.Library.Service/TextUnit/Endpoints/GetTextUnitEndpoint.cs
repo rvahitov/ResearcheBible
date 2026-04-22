@@ -10,7 +10,7 @@ using ResearchBible.Library.Service.TextUnit.DTO;
 
 namespace ResearchBible.Library.Service.TextUnit.Endpoints;
 
-public sealed class GetTextUnitEndpoint : Ep.Req<GetTextUnitByIdRequest>.Res<TextUnitDto>
+public sealed class GetTextUnitEndpoint : Ep.Req<GetTextUnitByIdRequest>.Res<TextUnitInfo>
 {
     private readonly IMediator _mediator;
 
@@ -46,7 +46,7 @@ public sealed class GetTextUnitEndpoint : Ep.Req<GetTextUnitByIdRequest>.Res<Tex
             return;
         }
 
-        var dto = new TextUnitDto
+        var dto = new TextUnitInfo
         {
             Id = readModel.Id.Value,
             BookId = readModel.BookId.Value,
