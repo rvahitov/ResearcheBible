@@ -110,6 +110,7 @@ public sealed class Book : AggregateRoot<BookId>
         CheckChapterTitle(chapter.Title);
         CheckChapterDoesNotExist(chapter.ChapterNumber);
         _chapters = _chapters.Add(chapter.ChapterNumber, chapter);
+        Version++;
     }
 
     public void ChangeChapterTitle(uint chapterNumber, string? title)
