@@ -28,6 +28,7 @@ public sealed class CreateTextUnitEndpoint : Ep.Req<CreateTextUnitRequest>.NoRes
         {
             b.Produces(StatusCodes.Status201Created);
             b.ProducesProblem(StatusCodes.Status400BadRequest);
+            b.WithTags("TextUnit");
         });
         Summary(new Summary());
         AllowAnonymous();

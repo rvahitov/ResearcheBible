@@ -3,6 +3,7 @@ using System.Threading;
 using System.Threading.Tasks;
 using FastEndpoints;
 using MediatR;
+using Microsoft.AspNetCore.Http;
 using ResearchBible.Library.Domain;
 using ResearchBible.Library.Domain.Commands;
 using ResearchBible.Library.Service.Book.DTO;
@@ -22,7 +23,13 @@ public sealed class AddBookAuthorEndpoint : Ep.Req<AddBookAuthorRequest>.NoRes
 
     public override void Configure()
     {
-        Post("/api/book/authors");
+        Post("/api/book/authors/add");
+        Description(b =>
+        {
+            b.Produces(StatusCodes.Status204NoContent);
+            b.ProducesProblem(StatusCodes.Status400BadRequest);
+            b.WithTags("Book");
+        });
         Summary(new Summary());
         AllowAnonymous();
         PostProcessors(

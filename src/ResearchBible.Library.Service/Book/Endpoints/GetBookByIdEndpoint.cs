@@ -30,6 +30,7 @@ public sealed class GetBookByIdEndpoint : Ep.Req<GetBookByIdRequest>.Res<FullBoo
             b.Produces(StatusCodes.Status200OK, contentType: "application/json");
             b.ProducesProblem(StatusCodes.Status404NotFound);
             b.ProducesProblem(StatusCodes.Status400BadRequest);
+            b.WithTags("Book");
         });
         Summary(new Summary());
         AllowAnonymous();

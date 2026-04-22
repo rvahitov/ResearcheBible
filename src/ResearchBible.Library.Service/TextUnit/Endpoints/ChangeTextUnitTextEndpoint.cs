@@ -29,6 +29,7 @@ public sealed class ChangeTextUnitTextEndpoint : Ep.Req<ChangeTextUnitTextReques
             b.Produces(StatusCodes.Status204NoContent);
             b.ProducesProblem(StatusCodes.Status400BadRequest);
             b.ProducesProblem(StatusCodes.Status409Conflict);
+            b.WithTags("TextUnit");
         });
         Summary(new Summary());
         PostProcessors(

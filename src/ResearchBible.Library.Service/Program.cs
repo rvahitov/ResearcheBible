@@ -15,7 +15,7 @@ DomainModule.RegisterServices(builder.Services);
 
 builder.Services.AddFastEndpoints().SwaggerDocument(o =>
 {
-    o.AutoTagPathSegmentIndex = 2;
+    o.AutoTagPathSegmentIndex = 0;
     o.UsePropertyNamingPolicy = false;
 });
 

@@ -29,6 +29,7 @@ public sealed class CreateBookEndpoint : Ep.Req<CreateBookRequest>.NoRes
         {
             b.Produces(StatusCodes.Status201Created);
             b.ProducesProblem(StatusCodes.Status400BadRequest);
+            b.WithTags("Book");
         });
         Summary(new Summary());
         AllowAnonymous();

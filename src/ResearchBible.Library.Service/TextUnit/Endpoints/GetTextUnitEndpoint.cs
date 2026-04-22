@@ -29,6 +29,7 @@ public sealed class GetTextUnitEndpoint : Ep.Req<GetTextUnitByIdRequest>.Res<Tex
             b.Produces(StatusCodes.Status404NotFound);
             b.Produces(StatusCodes.Status400BadRequest);
             b.Produces(StatusCodes.Status500InternalServerError);
+            b.WithTags("TextUnit");
         });
         Summary(new Summary());
         AllowAnonymous();
