@@ -63,20 +63,16 @@ file sealed class Summary : EndpointSummary<GetBookByIdRequest>
     public Summary()
     {
         Summary = "Gets a book by its ID.";
-        var id = Guid.Parse("09976A79-35E6-4379-B3CA-8084CED35963");
-        ExampleRequest = new GetBookByIdRequest
-        {
-            Id = id
-        };
+        ExampleRequest = Examples.GetBookByIdRequest;
         ResponseExamples = new Dictionary<int, object>
         {
             [200] =
                 new FullBookInfo
                 {
-                    Id = id,
-                    Title = "My awesome book",
-                    Language = "ENG",
-                    Authors = ["John Doe"],
+                    Id = Examples.BookId,
+                    Title = Examples.Title,
+                    Language = Examples.Language,
+                    Authors = [Examples.Author],
                     Chapters = []
                 }
         };

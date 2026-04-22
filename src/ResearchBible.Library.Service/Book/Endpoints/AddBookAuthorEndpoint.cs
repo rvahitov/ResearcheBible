@@ -42,7 +42,7 @@ public sealed class AddBookAuthorEndpoint : Ep.Req<AddBookAuthorRequest>.NoRes
     {
         var command = new AddBookAuthor
         {
-            BookId = new BookId(req.Id),
+            BookId = new BookId(req.BookId),
             Author = req.Author
         };
         await _mediator.Send(command, ct);
@@ -54,10 +54,6 @@ file sealed class Summary : EndpointSummary<AddBookAuthorRequest>
     public Summary()
     {
         Summary = "Adds an author to a book.";
-        ExampleRequest = new AddBookAuthorRequest
-        {
-            Id = Guid.Parse("09976A79-35E6-4379-B3CA-8084CED35963"),
-            Author = "Unknown"
-        };
+        ExampleRequest = Examples.AddBookAuthorRequest;
     }
 }

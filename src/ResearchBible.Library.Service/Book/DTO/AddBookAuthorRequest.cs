@@ -6,15 +6,15 @@ namespace ResearchBible.Library.Service.Book.DTO;
 
 public sealed class AddBookAuthorRequest
 {
-    public required Guid Id { get; init; }
+    public required Guid BookId { get; init; }
     public required string Author { get; init; }
 }
 
-public sealed class AddAuthorRequestValidator : Validator<AddBookAuthorRequest>
+public sealed class AddBookAuthorRequestValidator : Validator<AddBookAuthorRequest>
 {
-    public AddAuthorRequestValidator()
+    public AddBookAuthorRequestValidator()
     {
-        RuleFor(r => r.Id).NotEmpty();
+        RuleFor(r => r.BookId).NotEmpty();
         RuleFor(r => r.Author).NotEmpty().MaximumLength(255);
     }
 }

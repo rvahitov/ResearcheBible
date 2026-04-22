@@ -55,12 +55,6 @@ file sealed class Summary : EndpointSummary<CreateBookRequest>
     public Summary()
     {
         Summary = "Creates a new book.";
-        ExampleRequest = new CreateBookRequest
-        {
-            BookId = Guid.Parse("09976A79-35E6-4379-B3CA-8084CED35963"),
-            Title = "My awesome book",
-            Language = "ENG",
-            Authors = ["John Doe"]
-        };
+        ExampleRequest = Examples.CreateBookRequest;
     }
 }
