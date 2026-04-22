@@ -27,10 +27,10 @@ public sealed class AddBookAuthorHandler : IRequestHandler<AddBookAuthor>
         var book = await _repository.LoadAsync(request.BookId, cancellationToken)
                    ?? throw new BookNotFoundException(request.BookId);
         var version = book.Version;
+        book.AddAuthor(request.Author);
         // If the version is not changed, the state of the book is not changed
         // so we can skip saving and commiting.
         if (version == book.Version) return;
-        book.AddAuthor(request.Author);
         await _repository.SaveAsync(book, cancellationToken);
         await ouw.CommitAsync(cancellationToken);
     }

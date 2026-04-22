@@ -16,7 +16,7 @@ internal sealed class BookRepository(LibraryDataContext dataContext)
     {
         var bookEntity = await _dataContext.Books
             .Include(b => b.Authors)
-            .Include(b => b.Language)
+            .Include(b => b.Chapters)
             .SingleOrDefaultAsync(b => b.Id == id, cancellationToken);
         return bookEntity?.ToDomainModel();
     }
@@ -27,7 +27,7 @@ internal sealed class BookRepository(LibraryDataContext dataContext)
         {
             var entity = await _dataContext.Books
                 .Include(b => b.Authors)
-                .Include(b => b.Language)
+                .Include(b => b.Chapters)
                 .SingleOrDefaultAsync(b => b.Id == aggregateRoot.Id, cancellationToken);
             bool hasChanges;
             if (entity is null)
@@ -59,7 +59,7 @@ internal sealed class BookRepository(LibraryDataContext dataContext)
     {
         var entity = await _dataContext.Books
             .Include(b => b.Authors)
-            .Include(b => b.Language)
+            .Include(b => b.Chapters)
             .SingleOrDefaultAsync(b => b.Id == id, cancellationToken);
         return entity?.ToReadModel();
     }
